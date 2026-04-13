@@ -54,8 +54,3 @@ Security notes
 - Use secure key management for JWT signing keys (Key Vault / environment variables) and rotate keys periodically.
 - Validate and rate-limit endpoints involved in authentication and password reset to reduce abuse.
 
-Contributing
-- Open a PR with a clear description and tests for behavioral changes. Keep changes small and focused.
-
-License
-- Add a license file as appropriate for your repository.
