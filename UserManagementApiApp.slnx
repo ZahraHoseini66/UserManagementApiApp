@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UserManagementApi.Tests/UserManagementApi.Tests.csproj" Id="828a5198-c397-4399-9e3d-dd04cf4c7eae" />
+  <Project Path="UserManagementApi/UserManagementApi.csproj" />
+</Solution>
